@@ -41,7 +41,6 @@ onUnmounted(() => {
       <nav class="desktop-nav">
         <a href="#work">Work</a>
         <a href="#about">About</a>
-        <a href="#stack">Stack</a>
         <a href="#contact">Contact</a>
         <a href="/pranav-jadhav_20260310_1946.pdf" download="Pranav_Jadhav_Resume.pdf" class="resume-icon" aria-label="Download Resume" title="Download Resume">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -72,7 +71,6 @@ onUnmounted(() => {
     <nav class="mobile-nav">
       <a href="#work" @click="closeMobileMenu">Work</a>
       <a href="#about" @click="closeMobileMenu">About</a>
-      <a href="#stack" @click="closeMobileMenu">Stack</a>
       <a href="#contact" @click="closeMobileMenu">Contact</a>
       <a href="/pranav-jadhav_20260310_1946.pdf" download="Pranav_Jadhav_Resume.pdf" class="resume-icon-mobile" aria-label="Download Resume">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">

@@ -1,6 +1,13 @@
 <script setup lang="ts">
 // SVG path for a subtle noise overlay
 const noiseUrl = "data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E"
+
+const scrollToNext = () => {
+  const target = document.getElementById('about')
+  if (target) {
+    target.scrollIntoView({ behavior: 'smooth' })
+  }
+}
 </script>
 
 <template>
@@ -26,9 +33,9 @@ const noiseUrl = "data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://
     </div>
     
     <!-- Animated Scroll Indicator -->
-    <div class="scroll-indicator">
+    <button class="scroll-indicator" @click="scrollToNext" aria-label="Scroll to next section">
       <div class="chevron"></div>
-    </div>
+    </button>
   </section>
 </template>
 
@@ -152,6 +159,16 @@ const noiseUrl = "data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://
   transform: translateX(-50%);
   z-index: 2;
   opacity: 0.7;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 12px;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.scroll-indicator:hover {
+  opacity: 1;
+  transform: translateX(-50%) translateY(4px);
 }
 
 .chevron {
