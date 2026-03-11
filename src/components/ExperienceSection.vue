@@ -7,7 +7,7 @@ const experiences = [
     company: 'Swiggy',
     companyUrl: 'https://www.swiggy.com/',
     period: 'Aug 2024 - Present',
-    description: 'I worked on consolidating Swiggy’s communication platforms—handling SMS, WhatsApp, and Push Notifications—which helped reduce monthly infrastructure costs by ~$2.5K. Recently, I worked on the real-time catalog sync for Instamart (13M items) with Meta Ads and the Brandverse project. \n Most of my work involves managing high-throughput event pipelines that process millions of events per minute. Throughout these projects, I’ve gained hands-on exposure to a broad AWS stack including SQS, SES, DynamoDB, ElastiCache, and more.',
+    description: 'I worked on consolidating Swiggy’s communication platforms—handling SMS, WhatsApp, and Push Notifications—which helped reduce monthly infrastructure costs by ~$2.5K(per-month). Recently, I worked on the real-time catalog sync for Instamart (13M items) with Meta Ads and the Brandverse project. \n Most of my work involves managing high-throughput event pipelines that process millions of events per minute. \nThroughout these projects, I’ve gained hands-on exposure to a broad AWS stack including SQS, SES, DynamoDB, ElastiCache, and more.',
     tech: ['Go', 'Java', 'AWS', 'Kafka', 'LLMs', 'SQL', 'DynamoDB', 'SQS', 'SES', 'ElastiCache']
   },
   {
@@ -26,7 +26,7 @@ const experiences = [
     companyUrl: 'https://www.statestreet.com/us/en/about/our-story',
     period: 'May 2023 - Jul 2023',
     description: 'I was part of the platform migration from Axiom V9 to V10, ensuring everything stayed accurate during the move. I also developed automated testing workflows to help the QA team release more reliably.',
-    tech: ['Java', 'SQL', 'Axiom', 'QA Automation']
+    tech: ['Java', 'SQL', 'Axiom']
   }
 ]
 </script>
