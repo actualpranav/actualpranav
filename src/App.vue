@@ -39,10 +39,11 @@ onUnmounted(() => {
 
       <!-- Desktop Nav -->
       <nav class="desktop-nav">
-        <a href="#work">Work</a>
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Projects</a>
         <a href="#contact">Contact</a>
-        <a href="/pranav-jadhav_20260310_1946.pdf" download="Pranav_Jadhav_Resume.pdf" class="resume-icon" aria-label="Download Resume" title="Download Resume">
+        <a href="/Pranav-Jadhav-Resume.pdf" download="Pranav_Jadhav_Resume.pdf" class="resume-icon" aria-label="Download Resume" title="Download Resume">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
             <polyline points="14 2 14 8 20 8"></polyline>
@@ -69,10 +70,11 @@ onUnmounted(() => {
   <!-- Mobile Menu Overlay -->
   <div class="mobile-overlay" :class="{ 'is-open': isMobileMenuOpen }">
     <nav class="mobile-nav">
-      <a href="#work" @click="closeMobileMenu">Work</a>
       <a href="#about" @click="closeMobileMenu">About</a>
+      <a href="#experience" @click="closeMobileMenu">Experience</a>
+      <a href="#work" @click="closeMobileMenu">Projects</a>
       <a href="#contact" @click="closeMobileMenu">Contact</a>
-      <a href="/pranav-jadhav_20260310_1946.pdf" download="Pranav_Jadhav_Resume.pdf" class="resume-icon-mobile" aria-label="Download Resume">
+      <a href="/Pranav-Jadhav-Resume.pdf" download="Pranav_Jadhav_Resume.pdf" class="resume-icon-mobile" aria-label="Download Resume">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
           <polyline points="14 2 14 8 20 8"></polyline>
@@ -161,8 +163,8 @@ header.is-scrolled {
     color: var(--color-terre-cuite);
   }
 
-  .desktop-nav a:not(.resume-icon)::hover::after,
-  .desktop-nav a:not(.resume-icon)::focus-visible::after {
+  .desktop-nav a:not(.resume-icon):hover::after,
+  .desktop-nav a:not(.resume-icon):focus-visible::after {
     width: 100%;
   }
 

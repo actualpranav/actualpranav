@@ -4,9 +4,9 @@ import ProjectCard from './ProjectCard.vue'
 const projects = [
   {
     id: 5,
-    title: 'LLM On-call Summary Generator',
-    description: 'Developed an LLM-powered tool to automate weekly reliability and cost reports, reducing on-call preparation time from 5 hours to just minutes.',
-    tags: ['LLM', 'Python', 'AWS', 'Slack'],
+    title: 'LLM Alert-Summary Generator',
+    description: 'Co-built an LLM tool for weekly reliability reviews that groups Opsgenie alerts with their Slack discussions into per-alert root-cause summaries, cutting prep from 4-5 hours to minutes; adopted by three other teams.',
+    tags: ['LLMs', 'Opsgenie', 'Slack', 'Reliability'],
   },
   {
     id: 1,

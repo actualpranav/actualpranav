@@ -3,6 +3,7 @@ import { ref } from 'vue'
 
 const currentYear = new Date().getFullYear();
 const email = 'pranavpjadhav154@gmail.com';
+const phone = '+91 74995 65518';
 const isCopied = ref(false);
 
 const copyEmail = async () => {
@@ -26,7 +27,7 @@ const copyEmail = async () => {
       <h2 class="contact-title">Work together?</h2>
       
       <p class="contact-subline">
-        Open to full-time roles, contracts, and interesting problems.
+        Based in Bengaluru, India &middot; Open to interesting backend &amp; distributed systems problems.
       </p>
       
       <div class="email-wrapper">
@@ -44,6 +45,8 @@ const copyEmail = async () => {
           <span class="copy-tooltip" v-if="isCopied">Copied!</span>
         </button>
       </div>
+
+      <a href="tel:+917499565518" class="phone-link mono-label">{{ phone }}</a>
       
       <div class="social-links">
         <a href="https://www.linkedin.com/in/actualpranav/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
@@ -124,8 +127,20 @@ const copyEmail = async () => {
   justify-content: center;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: var(--spacing-xl);
+  margin-bottom: var(--spacing-sm);
   max-width: 100%;
+}
+
+.phone-link {
+  color: var(--color-eau-trouble);
+  margin-bottom: var(--spacing-xl);
+  letter-spacing: 0.08em;
+  transition: color 0.2s ease;
+}
+
+.phone-link:hover,
+.phone-link:focus-visible {
+  color: var(--color-terre-cuite);
 }
 
 .email-link {

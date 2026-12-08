@@ -8,13 +8,14 @@
       
       <!-- Left Column: About -->
       <div class="about-content">
+        <span class="mono-label about-label">// About</span>
         <h2 class="about-title">A bit about me</h2>
         <div class="about-body">
           <p>
-            I'm a backend engineer currently working as an SDE 1 at Swiggy. I specialize in designing horizontally scalable systems, optimizing costs, and building reliable microservices. 
+            I'm a backend engineer in Bengaluru with 2.5 years of experience designing and operating event-driven microservices and distributed systems in Go and Java on AWS and Kafka, including pipelines handling up to 575K events/min.
           </p>
           <p>
-            I enjoy exploring new technical landscapes and value the process of learning and adapting to different architectures.
+            Currently an SDE I at Swiggy (JAS 2026 Quarterly MVP), where I've scaled live notification delivery, consolidated high-throughput event pipelines, and built real-time catalog and LLM reliability tooling.
           </p>
         </div>
       </div>
@@ -32,17 +33,27 @@
             
             <div class="stack-line">
               <span class="stack-key">&gt; languages</span>
-              <span class="stack-value">go, java, python, javascript, sql, springboot, dropwizard, reactjs, grpc</span>
+              <span class="stack-value">Go, Java, Python, JavaScript, SQL</span>
+            </div>
+
+            <div class="stack-line">
+              <span class="stack-key">&gt; architecture</span>
+              <span class="stack-value">Microservices, Distributed Systems, Event-Driven Architecture, REST APIs, System Design</span>
             </div>
             
             <div class="stack-line">
-              <span class="stack-key">&gt; infra & db</span>
-              <span class="stack-value">mysql, dynamodb, redis, mongodb, firebase, aws, kafka, haproxy, kql</span>
+              <span class="stack-key">&gt; backend &amp; msg</span>
+              <span class="stack-value">Spring Boot, Dropwizard, gRPC, Kafka, FCM/APNs, MoEngage</span>
             </div>
             
             <div class="stack-line">
-              <span class="stack-key">&gt; tools</span>
-              <span class="stack-value">github, jetbrains, llms, databricks, fcm</span>
+              <span class="stack-key">&gt; data &amp; infra</span>
+              <span class="stack-value">AWS (DynamoDB, SQS, SES, Lambda, ElastiCache, EC2), Docker, Kubernetes, Redis, MySQL, MongoDB, Databricks, Firebase, HAProxy</span>
+            </div>
+            
+            <div class="stack-line">
+              <span class="stack-key">&gt; observability &amp; ai</span>
+              <span class="stack-value">Grafana, Prometheus, Opsgenie, KQL, LLM integrations, Claude Code, Cursor, Codex</span>
             </div>
           </div>
         </div>
@@ -74,6 +85,12 @@
 }
 
 /* About Column */
+.about-label {
+  color: var(--color-eau-trouble);
+  display: block;
+  margin-bottom: var(--spacing-xs);
+}
+
 .about-title {
   color: var(--color-nuage-de-lait);
   font-size: var(--text-h1);
@@ -147,6 +164,7 @@
 @media (min-width: 640px) {
   .stack-line {
     flex-direction: row;
+    gap: 12px;
   }
 }
 
@@ -156,7 +174,7 @@
 
 .stack-key {
   color: var(--color-nuage-de-lait);
-  width: 140px; /* Fixed width for alignment like a table */
+  width: 175px; /* Fixed width for alignment like a table */
   flex-shrink: 0;
 }
 

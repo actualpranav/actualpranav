@@ -17,17 +17,17 @@ const scrollToNext = () => {
     
     <div class="container hero-content">
       <div class="label-wrapper">
-        <span class="mono-label hero-label">Software Developer</span>
+        <span class="mono-label hero-label">Backend Engineer &middot; Go &middot; Java &middot; Kafka &middot; AWS</span>
       </div>
       
       <h1 class="hero-name">Pranav Jadhav.</h1>
       
       <p class="hero-tagline">
-        I build the systems that power what people see.
+        Designing event-driven microservices and distributed systems handling up to 575K events/min.
       </p>
       
       <div class="hero-actions">
-        <a href="#work" class="btn btn-primary">See my work &rarr;</a>
+        <a href="#experience" class="btn btn-primary">See my work &rarr;</a>
         <a href="#contact" class="btn btn-ghost">Get in touch</a>
       </div>
     </div>
