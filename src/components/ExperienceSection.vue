@@ -21,11 +21,11 @@ const experiences: Experience[] = [
     highlights: [
       'Led the notification-service workstream for Android Live Notifications and order-tracking/ETA push: owned FCM/APNs integrations and non-functional requirements, scaling notification infrastructure and downstream systems to ~300K requests/min peak throughput (Kafka partitions from 6 to 24, higher DynamoDB capacity and autoscaling limits); upgraded FCM to Firebase Admin SDK v4 with delivery-latency metrics.',
       'Co-built an LLM alert-summary generator for weekly reliability reviews that groups Opsgenie alerts with their Slack discussion into per-alert root-cause summaries, cutting weekly preparation from 4-5 hours to minutes; adopted by three other teams.',
-      'Built catalog integration between a quick-commerce storefront and a paid-social ads partner (via Smartly to Meta): near-real-time sync for 2M updates/day across 13M items, reducing product-detail-page miss rate from 10% to 0% (+20,000 incremental orders/day); later extended it to a Food item-level catalog.',
+      'Built catalog integration between a quick-commerce storefront and a paid-social ads partner (via Smartly to Meta): near-real-time sync for 2M updates/day across 13M items, reducing product-detail-page miss rate from 10% to 0% (+20,000 incremental orders/day); later extended it to Swiggy Food item-level catalogs.',
       'Retired a marketing-events Lambda and consolidated delivery-partner events into a central event-processing service (batching SQS consumer, dead-letter queue, feature-flagged producer cutover), adding event- and client-level metrics across 40+ event types from 5 upstream systems at 575K events/min and cutting cloud spend by ~$430/month.',
       'Led the deprecation of two legacy notification services: containerized and migrated the customer push service to a Spring Boot application, and removed a vendor identity-resolution hop (50% fewer hops, two Kafka topics retired), cutting infrastructure costs by ~$2,100/month.',
       'Drove multi-tenancy for marketing events and push notifications (per-app routing and tenant-segregated metadata) to onboard new consumer and partner apps; authored an onboarding SOP that cut new-app setup from ~1.5 days to minutes, with the new apps generating 450K daily marketing events and 650K daily push notifications.',
-      'Designed and shipped the event-driven streak-reminder pipeline behind evening at-risk and inactive-user nudges for the Buzz Money rewards campaign, which reached 10M users and delivered +9,628 incremental orders/day (+29%) and +167K incremental visits (+80%) vs. the July pre-period.'
+      'Designed and shipped the event-driven streak-reminder pipeline behind evening at-risk and inactive-user nudges for the Buzz Money rewards campaign, reaching 10M users and delivering +9,628 incremental orders/day (+29%) and +167K incremental visits (+80%).'
     ],
     tech: ['Go', 'Java', 'Spring Boot', 'Kafka', 'AWS', 'DynamoDB', 'SQS', 'Lambda', 'FCM / APNs', 'Docker', 'Kubernetes', 'LLMs']
   },
@@ -96,16 +96,16 @@ const experiences: Experience[] = [
         <article class="credential-card">
           <span class="mono-label credential-label">// Award</span>
           <h3 class="credential-title">Quarterly Most Valuable Player (MVP)</h3>
-          <div class="credential-meta mono-label">Swiggy &middot; JAS 2026 (July&ndash;September)</div>
+          <div class="credential-meta mono-label">Swiggy &middot; Q3 2026 (July&ndash;September)</div>
           <p class="credential-desc">
-            For embodying the 'Take Charge' spirit, consistently prioritizing Swiggy's success, driving bold initiatives, and delivering excellence.
+            Recognized for embodying the &lsquo;Take Charge&rsquo; spirit, prioritizing Swiggy&rsquo;s success, driving bold initiatives, and delivering excellence.
           </p>
         </article>
 
         <article class="credential-card">
           <span class="mono-label credential-label">// Education</span>
           <h3 class="credential-title">B.Tech in Computer Science</h3>
-          <div class="credential-meta mono-label">VIIT, Pune &middot; July 2019 &ndash; June 2023</div>
+          <div class="credential-meta mono-label">July 2019 &ndash; June 2023</div>
           <p class="credential-desc">
             Vishwakarma Institute of Information Technology, Pune
           </p>

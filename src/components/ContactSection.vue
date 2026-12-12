@@ -27,7 +27,7 @@ const copyEmail = async () => {
       <h2 class="contact-title">Work together?</h2>
       
       <p class="contact-subline">
-        Based in Bengaluru, India &middot; Open to interesting backend &amp; distributed systems problems.
+        Based in Bengaluru, India &middot; Open to full-time roles and interesting backend problems.
       </p>
       
       <div class="email-wrapper">

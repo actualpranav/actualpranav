@@ -12,28 +12,28 @@ const projects = [
     id: 1,
     title: 'Amazon Clone',
     description: 'Full-stack e-commerce replica with Stripe payments, real-time Firestore synchronization, and Firebase serverless logic.',
-    tags: ['reactjs', 'node.js', 'Firebase', 'Stripe', 'Firebase Realtime Database'],
+    tags: ['React', 'Node.js', 'Firebase', 'Stripe', 'Firestore'],
     githubUrl: 'https://github.com/actualpranav/amazon-clone',
     liveUrl: 'https://challenge-629de.web.app/',
   },
   {
     id: 3,
     title: 'PraNow',
-    description: 'An interactive personal platform featuring a custom UI engine and dynamic state management',
-    tags: ['vuejs', 'vite'],
+    description: 'An interactive personal platform featuring a custom UI engine and dynamic state management.',
+    tags: ['Vue.js', 'Vite'],
     liveUrl: 'https://pranow.vercel.app/',
   },
   {
     id: 2,
     title: 'Tic-Tac-Toe Engine',
     description: 'Core Java customizable game supporting 26x26 boards and bots using MVC architecture, SOLID principles, and OOP concepts.',
-    tags: ['java', 'oop', 'mvc'],
+    tags: ['Java', 'OOP', 'MVC'],
   },
   {
     id: 4,
     title: 'ClipKboard',
     description: 'A cloud-synced clipboard tool for effortless text sharing across devices, powered by real-time database lookups based on usernames.',
-    tags: ['reactjs', 'firebase', 'firestore'],
+    tags: ['React', 'Firebase', 'Firestore'],
     liveUrl: 'https://clipkboard.web.app/',
   }
 ]

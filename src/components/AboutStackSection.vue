@@ -12,10 +12,10 @@
         <h2 class="about-title">A bit about me</h2>
         <div class="about-body">
           <p>
-            I'm a backend engineer in Bengaluru with 2.5 years of experience designing and operating event-driven microservices and distributed systems in Go and Java on AWS and Kafka, including pipelines handling up to 575K events/min.
+            I'm a backend engineer based in Bengaluru, currently working as an SDE I at Swiggy. Over the past 2.5 years, I've focused on designing and operating event-driven microservices and distributed systems in Go and Java on AWS and Kafka.
           </p>
           <p>
-            Currently an SDE I at Swiggy (JAS 2026 Quarterly MVP), where I've scaled live notification delivery, consolidated high-throughput event pipelines, and built real-time catalog and LLM reliability tooling.
+            Most of my work revolves around scaling high-throughput notification and event pipelines, simplifying legacy architectures, and building practical reliability tooling.
           </p>
         </div>
       </div>
@@ -53,7 +53,7 @@
             
             <div class="stack-line">
               <span class="stack-key">&gt; observability &amp; ai</span>
-              <span class="stack-value">Grafana, Prometheus, Opsgenie, KQL, LLM integrations, Claude Code, Cursor, Codex</span>
+              <span class="stack-value">Grafana, Prometheus, Opsgenie, KQL, LLM Integrations</span>
             </div>
           </div>
         </div>

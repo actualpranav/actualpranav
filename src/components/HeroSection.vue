@@ -17,13 +17,13 @@ const scrollToNext = () => {
     
     <div class="container hero-content">
       <div class="label-wrapper">
-        <span class="mono-label hero-label">Backend Engineer &middot; Go &middot; Java &middot; Kafka &middot; AWS</span>
+        <span class="mono-label hero-label">Backend Engineer</span>
       </div>
       
       <h1 class="hero-name">Pranav Jadhav.</h1>
       
       <p class="hero-tagline">
-        Designing event-driven microservices and distributed systems handling up to 575K events/min.
+        I design and scale distributed backend systems in Go, Java, and Kafka.
       </p>
       
       <div class="hero-actions">
