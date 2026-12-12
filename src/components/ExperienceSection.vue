@@ -95,10 +95,10 @@ const experiences: Experience[] = [
       <div class="credentials-grid">
         <article class="credential-card">
           <span class="mono-label credential-label">// Award</span>
-          <h3 class="credential-title">Quarterly Most Valuable Player (MVP)</h3>
-          <div class="credential-meta mono-label">Swiggy &middot; Q3 2026 (July&ndash;September)</div>
+          <h3 class="credential-title">Swiggy Quarterly MVP Award</h3>
+          <div class="credential-meta mono-label">July&ndash;September 2026</div>
           <p class="credential-desc">
-            Recognized for embodying the &lsquo;Take Charge&rsquo; spirit, prioritizing Swiggy&rsquo;s success, driving bold initiatives, and delivering excellence.
+            Awarded for taking ownership and driving key backend engineering initiatives.
           </p>
         </article>
 
