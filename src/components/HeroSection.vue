@@ -23,7 +23,7 @@ const scrollToNext = () => {
       <h1 class="hero-name">Pranav Jadhav.</h1>
       
       <p class="hero-tagline">
-        I design and scale distributed backend systems in Go, Java, and Kafka.
+        I design and scale distributed backend systems in Go and Java.
       </p>
       
       <div class="hero-actions">
